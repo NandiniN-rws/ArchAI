@@ -1,0 +1,2 @@
+# Provisional research plan
+Investigate learned room relationship priors + constraint-aware geometric generation + evidence-grounded regulatory retrieval + bounded revision. This is a candidate direction, not a verified novelty claim. Review literature before claiming a gap. Audit dataset provenance/license, define graph representation, create group-aware leakage-resistant splits, compare simple baselines with GCN/GraphSAGE/GAT, evaluate geometry validity and constraint satisfaction, and manually validate regulatory retrieval citations. Do not fabricate results.

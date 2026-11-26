@@ -1,0 +1,12 @@
+# FORM/SPACE development rules
+- Never claim legal approval, code compliance, certification or construction readiness.
+- Never invent clauses, thresholds, citations, datasets, model metrics or experimental results.
+- Keep regulatory/sustainability statuses `NOT ASSESSED` until verified primary documents and testable rules are configured.
+- Never claim GNN or agentic AI is implemented unless actual models/tools/workflows and tests exist.
+- The 2D plan and 3D scene must consume the same backend geometry.
+- Preserve user room counts, floor count and orientation; report conflicts.
+- Ask before deleting/overwriting user data.
+- Run tests before claiming they pass.
+- Keep README and docs/IMPLEMENTATION_STATUS.md updated.
+- Wheel scroll down moves forward and up moves backward; it must not zoom.
+- Eye-level camera, WASD controls, floor selector and room navigation should remain.
